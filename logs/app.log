@@ -1,0 +1,248 @@
+2026-08-06T14:55:51.531+03:00  INFO 2888 --- [main] c.s.d.DesktopSignerApplication           : Starting DesktopSignerApplication v1.9.1 using Java 21.0.3 with PID 2888 (Z:\Users\oguzhan\Desktop\desktop-signer\desktop-signer.jar started by crossover in Y:\Documents\antigravity\kind-oppenheimer)
+2026-08-06T14:55:51.537+03:00  INFO 2888 --- [main] c.s.d.DesktopSignerApplication           : The following 1 profile is active: "production"
+2026-08-06T14:55:55.576+03:00  INFO 2888 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9898 (http)
+2026-08-06T14:55:55.613+03:00  INFO 2888 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-06T14:55:55.615+03:00  INFO 2888 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.4]
+2026-08-06T14:55:55.824+03:00  INFO 2888 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-06T14:55:55.825+03:00  INFO 2888 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4136 ms
+2026-08-06T14:55:57.993+03:00  INFO 2888 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9898 (http) with context path ''
+2026-08-06T14:55:57.996+03:00  INFO 2888 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-08-06T14:55:57.998+03:00  INFO 2888 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@379ab47b]]
+2026-08-06T14:55:57.999+03:00  INFO 2888 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-08-06T14:55:58.043+03:00  INFO 2888 --- [main] c.s.d.DesktopSignerApplication           : Started DesktopSignerApplication in 7.87 seconds (process running for 9.775)
+2026-08-06T14:55:58.050+03:00  INFO 2888 --- [main] c.s.d.DesktopSignerApplication           : Desktop Signer is started with version 1.9.1
+
+2026-08-06T14:56:01.264+03:00  INFO 2888 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-08-06T14:56:01.341+03:00 ERROR 2888 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.Error: Probable fatal error: No physical fonts found.
+	at java.desktop/sun.font.SunFontManager.lambda$getDefaultPhysicalFont$0(Unknown Source) ~[na:na]
+	at java.base/java.util.Optional.orElseThrow(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.SunFontManager.getDefaultPhysicalFont(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.CompositeFont.doDeferredInitialisation(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.CompositeFont.getSlotFont(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.CompositeFont.useAAForPtSize(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.FontStrikeDesc.getAAHintIntVal(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.Font2D.getStrike(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.FontDesignMetrics.initMatrixAndMetrics(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.FontDesignMetrics.<init>(Unknown Source) ~[na:na]
+	at java.desktop/sun.font.FontDesignMetrics.getMetrics(Unknown Source) ~[na:na]
+	at java.desktop/sun.swing.SwingUtilities2.getFontMetrics(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JComponent.getFontMetrics(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.plaf.basic.BasicLabelUI.getPreferredSize(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JComponent.getPreferredSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.GridBagLayout.GetLayoutInfo(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.GridBagLayout.getLayoutInfo(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.GridBagLayout.preferredLayoutSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Container.preferredSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Container.getPreferredSize(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JComponent.getPreferredSize(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JRootPane$RootLayout.preferredLayoutSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Container.preferredSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Container.getPreferredSize(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JComponent.getPreferredSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.BorderLayout.preferredLayoutSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Container.preferredSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Container.getPreferredSize(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Window.pack(Unknown Source) ~[na:na]
+	at com.sh.desktopsigner.UI.UIFrameManager.showMainUI(UIFrameManager.java:39) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.DesktopSignerApplication.run(DesktopSignerApplication.java:39) ~[classes!/:1.9.1]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:758) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:748) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:150) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at com.sh.desktopsigner.DesktopSignerApplication.main(DesktopSignerApplication.java:29) ~[classes!/:1.9.1]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]
+	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.JarLauncher.main(JarLauncher.java:65) ~[desktop-signer.jar:1.9.1]
+
+2026-08-06T14:56:01.369+03:00  INFO 2888 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-08-06T14:56:01.371+03:00  INFO 2888 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@379ab47b]]
+2026-08-06T14:56:01.372+03:00  INFO 2888 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-08-06T14:56:15.840+03:00  INFO 2956 --- [main] c.s.d.DesktopSignerApplication           : Starting DesktopSignerApplication v1.9.1 using Java 21.0.3 with PID 2956 (Z:\Users\oguzhan\Desktop\desktop-signer\desktop-signer.jar started by crossover in Y:\Documents\antigravity\kind-oppenheimer)
+2026-08-06T14:56:15.849+03:00  INFO 2956 --- [main] c.s.d.DesktopSignerApplication           : The following 1 profile is active: "production"
+2026-08-06T14:56:20.206+03:00  INFO 2956 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9898 (http)
+2026-08-06T14:56:20.242+03:00  INFO 2956 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-06T14:56:20.242+03:00  INFO 2956 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.4]
+2026-08-06T14:56:20.493+03:00  INFO 2956 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-06T14:56:20.494+03:00  INFO 2956 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4484 ms
+2026-08-06T14:56:22.905+03:00  INFO 2956 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9898 (http) with context path ''
+2026-08-06T14:56:22.912+03:00  INFO 2956 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-08-06T14:56:22.914+03:00  INFO 2956 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@7cc586a8]]
+2026-08-06T14:56:22.914+03:00  INFO 2956 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-08-06T14:56:22.956+03:00  INFO 2956 --- [main] c.s.d.DesktopSignerApplication           : Started DesktopSignerApplication in 8.51 seconds (process running for 10.269)
+2026-08-06T14:56:22.962+03:00  INFO 2956 --- [main] c.s.d.DesktopSignerApplication           : Desktop Signer is started with version 1.9.1
+
+2026-08-06T14:56:23.391+03:00 ERROR 2956 --- [main] c.s.d.DesktopSignerApplication           : Unexpected error occured while application is running
+
+java.awt.HeadlessException: null
+	at java.desktop/java.awt.GraphicsEnvironment.checkHeadless(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Window.<init>(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Frame.<init>(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Frame.<init>(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JFrame.<init>(Unknown Source) ~[na:na]
+	at com.sh.desktopsigner.UI.UIFrameManager.showMainUI(UIFrameManager.java:35) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.DesktopSignerApplication.run(DesktopSignerApplication.java:39) ~[classes!/:1.9.1]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:758) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:748) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:150) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at com.sh.desktopsigner.DesktopSignerApplication.main(DesktopSignerApplication.java:29) ~[classes!/:1.9.1]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]
+	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.JarLauncher.main(JarLauncher.java:65) ~[desktop-signer.jar:1.9.1]
+
+2026-08-06T14:56:24.556+03:00  INFO 2956 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-08-06T14:56:24.673+03:00 ERROR 2956 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.IllegalStateException: Failed to execute ApplicationRunner
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:761) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:748) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:150) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	at com.sh.desktopsigner.DesktopSignerApplication.main(DesktopSignerApplication.java:29) ~[classes!/:1.9.1]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]
+	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58) ~[desktop-signer.jar:1.9.1]
+	at org.springframework.boot.loader.JarLauncher.main(JarLauncher.java:65) ~[desktop-signer.jar:1.9.1]
+Caused by: java.awt.HeadlessException: null
+	at java.desktop/java.awt.GraphicsEnvironment.checkHeadless(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Window.<init>(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Frame.<init>(Unknown Source) ~[na:na]
+	at java.desktop/java.awt.Frame.<init>(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.SwingUtilities$SharedOwnerFrame.<init>(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.SwingUtilities.getSharedOwnerFrame(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JOptionPane.getRootFrame(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JOptionPane.showOptionDialog(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JOptionPane.showMessageDialog(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JOptionPane.showMessageDialog(Unknown Source) ~[na:na]
+	at java.desktop/javax.swing.JOptionPane.showMessageDialog(Unknown Source) ~[na:na]
+	at com.sh.desktopsigner.DesktopSignerApplication.run(DesktopSignerApplication.java:43) ~[classes!/:1.9.1]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:758) ~[spring-boot-3.0.1.jar!/:3.0.1]
+	... 10 common frames omitted
+
+2026-08-06T14:56:24.696+03:00  INFO 2956 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-08-06T14:56:24.698+03:00  INFO 2956 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@7cc586a8]]
+2026-08-06T14:56:24.699+03:00  INFO 2956 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-08-06T14:56:29.781+03:00  INFO 2820 --- [main] c.s.d.DesktopSignerApplication           : Starting DesktopSignerApplication v1.9.1 using Java 21.0.3 with PID 2820 (Z:\Users\oguzhan\Desktop\desktop-signer\desktop-signer.jar started by crossover in Y:\Documents\antigravity\kind-oppenheimer)
+2026-08-06T14:56:29.788+03:00  INFO 2820 --- [main] c.s.d.DesktopSignerApplication           : The following 1 profile is active: "production"
+2026-08-06T14:56:33.897+03:00  INFO 2820 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9898 (http)
+2026-08-06T14:56:33.947+03:00  INFO 2820 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-06T14:56:33.949+03:00  INFO 2820 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.4]
+2026-08-06T14:56:34.163+03:00  INFO 2820 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-06T14:56:34.165+03:00  INFO 2820 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4200 ms
+2026-08-06T14:56:36.445+03:00  INFO 2820 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9898 (http) with context path ''
+2026-08-06T14:56:36.449+03:00  INFO 2820 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-08-06T14:56:36.451+03:00  INFO 2820 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@7cc586a8]]
+2026-08-06T14:56:36.451+03:00  INFO 2820 --- [main] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-08-06T14:56:36.506+03:00  INFO 2820 --- [main] c.s.d.DesktopSignerApplication           : Started DesktopSignerApplication in 8.049 seconds (process running for 9.629)
+2026-08-06T14:56:36.513+03:00  INFO 2820 --- [main] c.s.d.DesktopSignerApplication           : Desktop Signer is started with version 1.9.1
+
+2026-08-06T14:56:39.996+03:00  INFO 2820 --- [main] c.s.d.service.GatewayApiService          : Getting minimum version
+2026-08-06T14:56:41.297+03:00  INFO 2820 --- [main] c.s.d.service.GatewayApiService          : Successfully retrieved minimum version: 191
+2026-08-06T14:56:48.730+03:00  INFO 2820 --- [http-nio-9898-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-06T14:56:48.732+03:00  INFO 2820 --- [http-nio-9898-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-06T14:56:48.743+03:00  INFO 2820 --- [http-nio-9898-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 9 ms
+2026-08-06T14:56:52.430+03:00  INFO 2820 --- [clientInboundChannel-22] c.s.desktopsigner.service.DongleService  : getDongleList start with taxID : 7740742398
+2026-08-06T14:56:52.431+03:00  INFO 2820 --- [clientInboundChannel-22] c.s.desktopsigner.service.DongleService  : Reading all cards for taxId: 7740742398
+2026-08-06T14:56:52.593+03:00  INFO 2820 --- [clientInboundChannel-22] c.s.d.utils.SmartCardManagerV2           : Terminal size : 1
+2026-08-06T14:56:52.595+03:00  INFO 2820 --- [clientInboundChannel-22] c.s.d.utils.SmartCardManagerV2           : Getting smart card from terminal : Atlantis Bilisim ATR19
+2026-08-06T14:56:52.645+03:00  INFO 2820 --- [clientInboundChannel-22] t.g.t.u.e.a.s.p.card.ops.util.OpsUtil    : Will work with library path :akisp11.dll
+2026-08-06T14:56:52.654+03:00  WARN 2820 --- [clientInboundChannel-22] t.g.t.u.e.api.smartcard.pkcs11.SmartOp   : Warning in SmartOp
+
+java.io.IOException: PKCS11 wrapper objesi olusturulamadi
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.card.ops.PKCS11Ops.initialize(PKCS11Ops.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartCard.<init>(SmartCard.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartCard.<init>(SmartCard.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartOp.a(SmartOp.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartOp.getSlotAndCardType(SmartOp.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartOp.getSlotAndCardType(SmartOp.java) ~[signature-0.1.14.jar!/:na]
+	at com.sh.desktopsigner.utils.SmartCardManagerV2.getSmartCardInfoFromTerminal(SmartCardManagerV2.java:83) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.utils.SmartCardManagerV2.readAllCards(SmartCardManagerV2.java:72) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.service.DongleService.readAllCard(DongleService.java:51) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.service.DongleService.getDongleList(DongleService.java:38) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.socket.SocketController.lambda$getESignatures$0(SocketController.java:55) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.socket.SocketController.process(SocketController.java:108) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.socket.SocketController.getESignatures(SocketController.java:54) ~[classes!/:1.9.1]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:169) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:119) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.handler.invocation.AbstractMethodMessageHandler.handleMatch(AbstractMethodMessageHandler.java:568) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.simp.annotation.support.SimpAnnotationMethodMessageHandler.handleMatch(SimpAnnotationMethodMessageHandler.java:511) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.simp.annotation.support.SimpAnnotationMethodMessageHandler.handleMatch(SimpAnnotationMethodMessageHandler.java:93) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.handler.invocation.AbstractMethodMessageHandler.handleMessageInternal(AbstractMethodMessageHandler.java:523) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.handler.invocation.AbstractMethodMessageHandler.handleMessage(AbstractMethodMessageHandler.java:458) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.support.ExecutorSubscribableChannel$SendTask.run(ExecutorSubscribableChannel.java:144) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[na:na]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
+Caused by: java.io.IOException: Module not found.
+akisp11.dll
+	at jdk.crypto.cryptoki/sun.security.pkcs11.wrapper.PKCS11.connect(Native Method) ~[jdk.crypto.cryptoki:na]
+	at jdk.crypto.cryptoki/sun.security.pkcs11.wrapper.PKCS11.<init>(Unknown Source) ~[jdk.crypto.cryptoki:na]
+	at jdk.crypto.cryptoki/sun.security.pkcs11.wrapper.PKCS11$SynchronizedPKCS11.<init>(Unknown Source) ~[jdk.crypto.cryptoki:na]
+	at jdk.crypto.cryptoki/sun.security.pkcs11.wrapper.PKCS11.getInstance(Unknown Source) ~[jdk.crypto.cryptoki:na]
+	... 26 common frames omitted
+
+2026-08-06T14:56:52.667+03:00  INFO 2820 --- [clientInboundChannel-22] c.s.d.utils.SmartCardManagerV2           : Slot no is null cant fetch card returning empty handed from terminal
+2026-08-06T14:56:52.668+03:00  INFO 2820 --- [clientInboundChannel-22] c.s.desktopsigner.service.DongleService  : Found 0 real cards for taxId: 7740742398
+2026-08-06T14:56:52.671+03:00  INFO 2820 --- [clientInboundChannel-22] c.s.desktopsigner.service.DongleService  : getDongleList end with taxID : 7740742398 : result size : 0
+2026-08-06T14:56:55.512+03:00  INFO 2820 --- [clientInboundChannel-25] c.s.desktopsigner.service.DongleService  : getDongleList start with taxID : 7740742398
+2026-08-06T14:56:55.512+03:00  INFO 2820 --- [clientInboundChannel-25] c.s.desktopsigner.service.DongleService  : Reading all cards for taxId: 7740742398
+2026-08-06T14:56:55.514+03:00  INFO 2820 --- [clientInboundChannel-25] c.s.d.utils.SmartCardManagerV2           : Terminal size : 1
+2026-08-06T14:56:55.514+03:00  INFO 2820 --- [clientInboundChannel-25] c.s.d.utils.SmartCardManagerV2           : Getting smart card from terminal : Atlantis Bilisim ATR19
+2026-08-06T14:56:55.517+03:00  INFO 2820 --- [clientInboundChannel-25] t.g.t.u.e.a.s.p.card.ops.util.OpsUtil    : Will work with library path :akisp11.dll
+2026-08-06T14:56:55.517+03:00  WARN 2820 --- [clientInboundChannel-25] t.g.t.u.e.api.smartcard.pkcs11.SmartOp   : Warning in SmartOp
+
+java.io.IOException: PKCS11 wrapper objesi olusturulamadi
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.card.ops.PKCS11Ops.initialize(PKCS11Ops.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartCard.<init>(SmartCard.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartCard.<init>(SmartCard.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartOp.a(SmartOp.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartOp.getSlotAndCardType(SmartOp.java) ~[signature-0.1.14.jar!/:na]
+	at tr.gov.tubitak.uekae.esya.api.smartcard.pkcs11.SmartOp.getSlotAndCardType(SmartOp.java) ~[signature-0.1.14.jar!/:na]
+	at com.sh.desktopsigner.utils.SmartCardManagerV2.getSmartCardInfoFromTerminal(SmartCardManagerV2.java:83) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.utils.SmartCardManagerV2.readAllCards(SmartCardManagerV2.java:72) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.service.DongleService.readAllCard(DongleService.java:51) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.service.DongleService.getDongleList(DongleService.java:38) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.socket.SocketController.lambda$getESignatures$0(SocketController.java:55) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.socket.SocketController.process(SocketController.java:108) ~[classes!/:1.9.1]
+	at com.sh.desktopsigner.socket.SocketController.getESignatures(SocketController.java:54) ~[classes!/:1.9.1]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:169) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:119) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.handler.invocation.AbstractMethodMessageHandler.handleMatch(AbstractMethodMessageHandler.java:568) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.simp.annotation.support.SimpAnnotationMethodMessageHandler.handleMatch(SimpAnnotationMethodMessageHandler.java:511) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.simp.annotation.support.SimpAnnotationMethodMessageHandler.handleMatch(SimpAnnotationMethodMessageHandler.java:93) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.handler.invocation.AbstractMethodMessageHandler.handleMessageInternal(AbstractMethodMessageHandler.java:523) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.handler.invocation.AbstractMethodMessageHandler.handleMessage(AbstractMethodMessageHandler.java:458) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at org.springframework.messaging.support.ExecutorSubscribableChannel$SendTask.run(ExecutorSubscribableChannel.java:144) ~[spring-messaging-6.0.3.jar!/:6.0.3]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[na:na]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
+Caused by: java.io.IOException: Module not found.
+akisp11.dll
+	at jdk.crypto.cryptoki/sun.security.pkcs11.wrapper.PKCS11.connect(Native Method) ~[jdk.crypto.cryptoki:na]
+	at jdk.crypto.cryptoki/sun.security.pkcs11.wrapper.PKCS11.<init>(Unknown Source) ~[jdk.crypto.cryptoki:na]
+	at jdk.crypto.cryptoki/sun.security.pkcs11.wrapper.PKCS11$SynchronizedPKCS11.<init>(Unknown Source) ~[jdk.crypto.cryptoki:na]
+	at jdk.crypto.cryptoki/sun.security.pkcs11.wrapper.PKCS11.getInstance(Unknown Source) ~[jdk.crypto.cryptoki:na]
+	... 26 common frames omitted
+
+2026-08-06T14:56:55.519+03:00  INFO 2820 --- [clientInboundChannel-25] c.s.d.utils.SmartCardManagerV2           : Slot no is null cant fetch card returning empty handed from terminal
+2026-08-06T14:56:55.519+03:00  INFO 2820 --- [clientInboundChannel-25] c.s.desktopsigner.service.DongleService  : Found 0 real cards for taxId: 7740742398
+2026-08-06T14:56:55.519+03:00  INFO 2820 --- [clientInboundChannel-25] c.s.desktopsigner.service.DongleService  : getDongleList end with taxID : 7740742398 : result size : 0
+2026-08-06T14:57:35.146+03:00  INFO 2820 --- [MessageBroker-1] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[1 current WS(1)-HttpStream(0)-HttpPoll(0), 1 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(1)-CONNECTED(1)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 27, active threads = 0, queued tasks = 0, completed tasks = 27], outboundChannel[pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 4], sockJsScheduler[pool size = 1, active threads = 1, queued tasks = 0, completed tasks = 0]
